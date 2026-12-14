@@ -89,6 +89,7 @@ with SV = t² – (t’)² = q² /c² (q is the distance covered by the kinetic 
 E is energy, the kinetic energy that creates spatial value, equivalent to 1 S or a spatial fraction c² km² . Thus, we can represent (map) E = tc² . Here, it doesn't mean E increases over time, but rather represents the creation of spatial value.
 Mass is essentially the spatial value of the energy system that has not yet been transformed into space.
 Law of Conservation of Spatial Value: t² = SV + (t’)²
+
 Many people often get confused and think that when they see an object moving in a frame of reference, the object's space and time is actually that of the frame. They don't realize that space and time are the intrinsic nature of the object itself, the state of the object. So, in Spatial Arithmetic, there is no concept of a frame of reference; instead, space and time and frequency phase are the intrinsic states of each object, the units of energy.
 
 **Spatial arithmetic explains the intrinsic frequency of particles**
